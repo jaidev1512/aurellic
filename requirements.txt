@@ -1,0 +1,21 @@
+# Core FastAPI dependencies
+fastapi
+uvicorn[standard]
+pydantic
+requests
+beautifulsoup4
+python-multipart
+python-dotenv
+
+# AI Services
+openai
+
+# PDF Processing
+PyPDF2
+pypdf
+
+# Optional: Simpler alternatives for testing
+# chromadb
+# transformers
+# torch  
+# sentence-transformers 
